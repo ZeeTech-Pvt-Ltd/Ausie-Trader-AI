@@ -46,6 +46,12 @@ export default function PrivacyPage() {
               the data only to display prices, and we do not send your contact details. TradingView
               applies its own privacy policy to the widget.
             </p>
+            <p>
+              The homepage loads a browser call widget from visitor-ring-demo-2.pages.dev. The widget
+              may ask for permission to call you while you are on the site, store a consent
+              preference and an anonymous identifier in your browser, and connect to its API, which
+              receives your IP address. We do not send your registration details to the widget.
+            </p>
 
             <h2>4. What we do not do</h2>
             <p>
