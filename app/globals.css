@@ -1205,6 +1205,7 @@ html.reduced-motion [data-reveal], html.reduced-motion [data-hero] { opacity: 1 
   .btn--lg,
   .btn--sm,
   .mobile-menu__nav .btn { font-size: 13px; }
+  .hero { padding: calc(var(--header-h) + 50px) 0 50px; }
 }
 
 /* ============================================================
