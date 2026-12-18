@@ -2,14 +2,6 @@
 
 import ReactDOM from 'react-dom'
 
-// The country picker loads small flag images from flagcdn.com. Connecting
-// while the rest of the page is still parsing saves a round trip when the
-// visitor reaches the form.
-export function SitePreloads() {
-  ReactDOM.preconnect('https://flagcdn.com', { crossOrigin: 'anonymous' })
-  return null
-}
-
 // The hero shot is the LCP element on the homepage. Preload it with the same
 // responsive candidates the <img> uses, so the browser starts the right file
 // before the document has been fully parsed.

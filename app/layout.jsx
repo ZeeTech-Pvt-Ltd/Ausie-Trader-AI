@@ -3,7 +3,6 @@ import Script from 'next/script'
 import './globals.css'
 import Header from '@/components/Header.jsx'
 import Footer from '@/components/Footer.jsx'
-import { SitePreloads } from '@/components/PreloadResources.jsx'
 
 // Self-hosted at build time, so the font files ship from this origin and
 // there is no render-blocking request to a third party.
@@ -71,7 +70,6 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en-AU" className={`${manrope.variable} ${jakarta.variable}`}>
       <body>
-        <SitePreloads />
         <a className="skip-link" href="#main">Skip to content</a>
         <Header />
         <main id="main">{children}</main>

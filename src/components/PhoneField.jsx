@@ -98,7 +98,7 @@ export default function PhoneField({
           onClick={() => setOpen((o) => !o)}
           aria-haspopup="listbox"
           aria-expanded={open}
-          aria-label={`Country: ${selected.name} (+${selected.dial})`}
+          aria-label={`+${selected.dial} ${selected.name}`}
         >
           <img src={flagUrl(selected.iso)} alt="" width="24" height="16" loading="lazy" />
           <span className="pf__code">+{selected.dial}</span>
