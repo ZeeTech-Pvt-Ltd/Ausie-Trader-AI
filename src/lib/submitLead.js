@@ -7,6 +7,8 @@
 // arrives at the relay as empty strings and comes back "Enter first name."
 // no matter what was typed.
 
+import { SITE_URL } from '../data/seo.js'
+
 const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 const OFFER_NAME = 'AusieTraderAI-Site'
 const ACCOUNT_PASSWORD = 'Lh23s3' // template constant, not a secret
@@ -60,6 +62,12 @@ export async function submitLead({ firstName, lastName, email, phone }) {
   const controller = new AbortController()
   const timeoutId = setTimeout(() => controller.abort(), TIMEOUT_MS)
 
+  const websiteUrl = typeof window !== 'undefined' ? window.location.origin : SITE_URL
+  const pageUrl =
+    typeof window !== 'undefined'
+      ? window.location.href.split('#')[0]
+      : `${SITE_URL}/`
+
   try {
     const response = await fetch(ENDPOINT, {
       method: 'POST',
@@ -72,6 +80,9 @@ export async function submitLead({ firstName, lastName, email, phone }) {
         password: ACCOUNT_PASSWORD,
         phone,
         offerName: OFFER_NAME,
+        custom1: websiteUrl,
+        custom2: pageUrl,
+        custom3: 'a',
       }),
     })
 
