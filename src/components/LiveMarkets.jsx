@@ -30,21 +30,50 @@ export default function LiveMarkets() {
     const container = containerRef.current
     if (!container) return
 
-    container.innerHTML = ''
+    let started = false
 
-    const widget = document.createElement('div')
-    widget.className = 'tradingview-widget-container__widget'
-    container.appendChild(widget)
+    const loadWidget = () => {
+      if (started) return
+      started = true
+      container.innerHTML = ''
 
-    const script = document.createElement('script')
-    script.src =
-      'https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js'
-    script.type = 'text/javascript'
-    script.async = true
-    script.innerHTML = JSON.stringify(WIDGET_CONFIG)
-    container.appendChild(script)
+      const widget = document.createElement('div')
+      widget.className = 'tradingview-widget-container__widget'
+      container.appendChild(widget)
+
+      const script = document.createElement('script')
+      script.src =
+        'https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js'
+      script.type = 'text/javascript'
+      script.async = true
+      script.innerHTML = JSON.stringify(WIDGET_CONFIG)
+      container.appendChild(script)
+    }
+
+    if (!('IntersectionObserver' in window)) {
+      loadWidget()
+      return () => {
+        container.innerHTML = ''
+      }
+    }
+
+    // The prices panel sits well below the fold. Load the third-party widget
+    // only when the visitor is about to reach it, so it stays off the initial
+    // main thread and network path.
+    const target = container.parentElement || container
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          observer.disconnect()
+          loadWidget()
+        }
+      },
+      { rootMargin: '200px 0px' }
+    )
+    observer.observe(target)
 
     return () => {
+      observer.disconnect()
       container.innerHTML = ''
     }
   }, [])
