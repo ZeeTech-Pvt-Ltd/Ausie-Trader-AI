@@ -14,7 +14,15 @@ export default function Cta() {
           <p className="cta__lead">
             Open your workspace and start with the chart you want to understand.
           </p>
-          <Button variant="yellow" size="lg" href="#register">Get Started</Button>
+          <Button
+            variant="yellow"
+            size="lg"
+            href="https://vectorai360.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Get Started
+          </Button>
           <p className="cta__note">No financial advice. No guaranteed returns. Research tools only.</p>
         </div>
       </div>
