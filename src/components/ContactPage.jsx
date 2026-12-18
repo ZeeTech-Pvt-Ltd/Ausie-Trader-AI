@@ -9,7 +9,7 @@ export default function ContactPage() {
       <PageHeader
         dark
         eyebrow="Contact Us"
-        title="We're here to help"
+        title="We're Here To Help"
         sub="Questions about the platform, your account or our trading tools? Our team is available during business hours and happy to point you in the right direction."
       />
 
@@ -17,18 +17,18 @@ export default function ContactPage() {
         <div className="container">
           <div className="contact__grid">
             <div className="contact__info" data-reveal>
-              <h2 className="h3">Reach us directly</h2>
+              <h2 className="h3">Reach Us Directly</h2>
               <p>
                 Choose whichever channel suits you. For account or platform questions, the form on
                 this page is the fastest way to get started.
               </p>
               <ul className="contact__list">
                 <li>
-                  <span>Email us</span>
+                  <span>Email Us</span>
                   <a href={`mailto:${CONTACT_INFO.email}`}>{CONTACT_INFO.email}</a>
                 </li>
                 <li>
-                  <span>Support hours</span>
+                  <span>Support Hours</span>
                   <b>{CONTACT_INFO.hours}</b>
                 </li>
               </ul>

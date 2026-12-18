@@ -10,24 +10,24 @@ const BADGES = ['Global Access', 'No credit card to start', 'Education included'
 
 const PILLARS = [
   {
-    title: 'AI assisted scanning',
+    title: 'AI Assisted Scanning',
     desc: 'Tools that watch price action across exchanges and flag unusual moves and gaps, so you always know where to look closer.',
   },
   {
-    title: 'Education, not promises',
+    title: 'Education, Not Promises',
     desc: 'Guides written for real beginners, from your first wallet to advanced research. We teach how markets work; we never guarantee outcomes.',
   },
   {
-    title: 'Security by design',
+    title: 'Security By Design',
     desc: 'Sign up only asks for basic contact details. No credit card, no wallet keys and no passwords, that stays between you and your providers.',
   },
 ];
 
 const VALUES = [
-  { num: '01', title: 'Clarity over complexity', desc: 'If an explanation needs an explanation, we rewrite it. Markets are complicated enough.' },
-  { num: '02', title: 'Evidence over hype', desc: 'We show the data and the reasoning, and we clearly label what is opinion versus fact.' },
-  { num: '03', title: 'Education first', desc: 'We’d rather you learn to fish than be handed a fish, especially when money is involved.' },
-  { num: '04', title: 'Honesty & accountability', desc: 'No guaranteed returns, no pressure tactics, and clear risk disclosure on every example we show.' },
+  { num: '01', title: 'Clarity Over Complexity', desc: 'If an explanation needs an explanation, we rewrite it. Markets are complicated enough.' },
+  { num: '02', title: 'Evidence Over Hype', desc: 'We show the data and the reasoning, and we clearly label what is opinion versus fact.' },
+  { num: '03', title: 'Education First', desc: 'We’d rather you learn to fish than be handed a fish, especially when money is involved.' },
+  { num: '04', title: 'Honesty & Accountability', desc: 'No guaranteed returns, no pressure tactics, and clear risk disclosure on every example we show.' },
 ];
 
 export default function AboutPage() {
@@ -39,7 +39,7 @@ export default function AboutPage() {
           <div className="about-hero__grid">
             <div className="about-hero__copy" data-reveal>
               <Eyebrow light>About Us</Eyebrow>
-              <h1 className="about-hero__title">Research that helps you decide, not guess.</h1>
+              <h1 className="about-hero__title">Research That Helps You Decide, Not Guess.</h1>
               <p className="about-hero__sub">
                 Trader AI is a global platform that pairs AI assisted market analysis with plain
                 English education. We help everyday people research Bitcoin, Ethereum and other
@@ -63,7 +63,7 @@ export default function AboutPage() {
                 height={800}
                 fetchPriority="high"
               />
-              <span className="about-hero__tag">Evidence over hype</span>
+              <span className="about-hero__tag">Evidence Over Hype</span>
             </div>
           </div>
         </div>
@@ -83,8 +83,8 @@ export default function AboutPage() {
               />
             </div>
             <div className="about-story__copy" data-reveal>
-              <Eyebrow>Our story</Eyebrow>
-              <h2 className="h2">We got tired of guessing.</h2>
+              <Eyebrow>Our Story</Eyebrow>
+              <h2 className="h2">We Got Tired Of Guessing.</h2>
               <p>
                 Trader AI started with a simple observation: most people don't have a crypto
                 problem, they have an information problem. Between jargon, hype and contradictory
@@ -109,8 +109,8 @@ export default function AboutPage() {
       <section className="about-focus">
         <div className="container">
           <div className="section-head" data-reveal>
-            <Eyebrow>What we focus on</Eyebrow>
-            <h2 className="h2">Three things, done properly.</h2>
+            <Eyebrow>What We Focus On</Eyebrow>
+            <h2 className="h2">Three Things, Done Properly.</h2>
           </div>
 
           <div className="about-focus__grid">
@@ -140,8 +140,8 @@ export default function AboutPage() {
       <section className="about-values">
         <div className="container">
           <div className="section-head" data-reveal>
-            <Eyebrow>What we value</Eyebrow>
-            <h2 className="h2">The way we work</h2>
+            <Eyebrow>What We Value</Eyebrow>
+            <h2 className="h2">The Way We Work</h2>
           </div>
 
           <div className="about-values__grid">
