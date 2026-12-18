@@ -31,16 +31,23 @@ export default function RiskBand() {
           </div>
 
           <figure className="risk-band__visual risk-band__shot">
-            <img
-              src="/images/risk-understand-first-1200.webp"
-              srcSet="/images/risk-understand-first-800.webp 800w, /images/risk-understand-first-1200.webp 1200w"
-              sizes="(max-width: 900px) calc(100vw - 40px), 520px"
-              alt="Illustration of an investor reviewing market risk on a laptop"
-              width="1200"
-              height="800"
-              loading="lazy"
-              decoding="async"
-            />
+            <picture>
+              <source
+                type="image/avif"
+                srcSet="/images/risk-understand-first-640.avif 640w, /images/risk-understand-first-800.avif 800w, /images/risk-understand-first-1200.avif 1200w"
+                sizes="(max-width: 900px) calc(100vw - 40px), 520px"
+              />
+              <img
+                src="/images/risk-understand-first-1200.webp"
+                srcSet="/images/risk-understand-first-640.webp 640w, /images/risk-understand-first-800.webp 800w, /images/risk-understand-first-1200.webp 1200w"
+                sizes="(max-width: 900px) calc(100vw - 40px), 520px"
+                alt="Illustration of an investor reviewing market risk on a laptop"
+                width="1200"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
           </figure>
         </div>
       </div>

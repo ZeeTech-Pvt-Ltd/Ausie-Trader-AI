@@ -15,16 +15,23 @@ export default function Showcase() {
           </div>
 
           <figure className="showcase__shot" data-reveal>
-            <img
-              src="/images/showcase-workspace-1200.webp"
-              srcSet="/images/showcase-workspace-800.webp 800w, /images/showcase-workspace-1200.webp 1200w"
-              sizes="(max-width: 900px) calc(100vw - 40px), 600px"
-              alt="Trading analysis workspace with portfolio value, AI confidence, watchlist and a market chart"
-              width="1200"
-              height="800"
-              loading="lazy"
-              decoding="async"
-            />
+            <picture>
+              <source
+                type="image/avif"
+                srcSet="/images/showcase-workspace-640.avif 640w, /images/showcase-workspace-800.avif 800w, /images/showcase-workspace-1200.avif 1200w"
+                sizes="(max-width: 900px) calc(100vw - 40px), 600px"
+              />
+              <img
+                src="/images/showcase-workspace-1200.webp"
+                srcSet="/images/showcase-workspace-640.webp 640w, /images/showcase-workspace-800.webp 800w, /images/showcase-workspace-1200.webp 1200w"
+                sizes="(max-width: 900px) calc(100vw - 40px), 600px"
+                alt="Trading analysis workspace with portfolio value, AI confidence, watchlist and a market chart"
+                width="1200"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
           </figure>
         </div>
 

@@ -227,6 +227,10 @@ p { margin: 0; }
 
 /* ---- hero visual ---- */
 .hero__visual { position: relative; z-index: 2; }
+.hero__visual picture,
+.platform__shot picture,
+.showcase__shot picture,
+.risk-band__shot picture { display: block; }
 .hero__img { width: 100%; height: auto; display: block; }
 @media (min-width: 1081px) {
   .hero__img { width: 132%; max-width: none; margin-left: -16%; }

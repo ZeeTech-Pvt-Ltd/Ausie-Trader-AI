@@ -26,16 +26,23 @@ export default function Platform() {
           </div>
 
           <figure className="platform__visual platform__shot" data-reveal>
-            <img
-              src="/images/platform-watchlist-1200.webp"
-              srcSet="/images/platform-watchlist-800.webp 800w, /images/platform-watchlist-1200.webp 1200w"
-              sizes="(max-width: 900px) calc(100vw - 40px), 560px"
-              alt="Workspace preview with a watchlist, market chart and Bitcoin, Ethereum and Solana rows"
-              width="1200"
-              height="800"
-              loading="lazy"
-              decoding="async"
-            />
+            <picture>
+              <source
+                type="image/avif"
+                srcSet="/images/platform-watchlist-640.avif 640w, /images/platform-watchlist-800.avif 800w, /images/platform-watchlist-1200.avif 1200w"
+                sizes="(max-width: 900px) calc(100vw - 40px), 560px"
+              />
+              <img
+                src="/images/platform-watchlist-1200.webp"
+                srcSet="/images/platform-watchlist-640.webp 640w, /images/platform-watchlist-800.webp 800w, /images/platform-watchlist-1200.webp 1200w"
+                sizes="(max-width: 900px) calc(100vw - 40px), 560px"
+                alt="Workspace preview with a watchlist, market chart and Bitcoin, Ethereum and Solana rows"
+                width="1200"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
           </figure>
         </div>
       </div>

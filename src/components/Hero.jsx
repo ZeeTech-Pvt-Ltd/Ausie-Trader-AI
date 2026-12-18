@@ -54,18 +54,25 @@ export default function Hero() {
         </div>
 
         <div className="hero__visual" aria-hidden="true">
-          <img
-            src="/herosection.webp"
-            srcSet="/herosection-480.webp 480w, /herosection-720.webp 720w, /herosection.webp 1448w"
-            sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 1080px) calc(100vw - 56px), 1374px"
-            alt=""
-            width="1448"
-            height="1086"
-            loading="eager"
-            fetchPriority="high"
-            data-hero="dash"
-            className="hero__img"
-          />
+          <picture>
+            <source
+              type="image/avif"
+              srcSet="/herosection-480.avif 480w, /herosection-640.avif 640w, /herosection-720.avif 720w, /herosection.avif 1448w"
+              sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 1080px) calc(100vw - 56px), 1374px"
+            />
+            <img
+              src="/herosection.webp"
+              srcSet="/herosection-480.webp 480w, /herosection-640.webp 640w, /herosection-720.webp 720w, /herosection.webp 1448w"
+              sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 1080px) calc(100vw - 56px), 1374px"
+              alt=""
+              width="1448"
+              height="1086"
+              loading="eager"
+              fetchPriority="high"
+              data-hero="dash"
+              className="hero__img"
+            />
+          </picture>
         </div>
       </div>
     </section>
