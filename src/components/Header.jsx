@@ -40,7 +40,7 @@ export default function Header() {
   const isActive = (to) => (to === '/' ? pathname === '/' : pathname === to)
 
   return (
-    <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
+    <header className={`site-header${scrolled ? ' is-scrolled' : ''}${menuOpen ? ' is-menu-open' : ''}`}>
       <div className="container site-header__inner">
         <Logo />
 
