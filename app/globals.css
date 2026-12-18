@@ -1200,6 +1200,13 @@ html.reduced-motion [data-reveal], html.reduced-motion [data-hero] { opacity: 1 
   .footer__bottom { flex-direction: column; align-items: flex-start; }
 }
 
+@media (max-width: 320px) {
+  .btn,
+  .btn--lg,
+  .btn--sm,
+  .mobile-menu__nav .btn { font-size: 13px; }
+}
+
 /* ============================================================
    REDUCED MOTION
    ============================================================ */
